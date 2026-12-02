@@ -1,2 +1,2 @@
 # control-task-2
-2 кр гитары
+https://annspekhova.github.io/control-task-2/
