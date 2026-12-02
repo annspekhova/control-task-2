@@ -1,0 +1,63 @@
+body {                                   
+    margin: 0;                           
+    font-family: 'Open Sans', sans-serif;
+    background: #ffffff;                 
+    color: #2e1f14;                      
+}       
+
+.logo {
+  max-width: 200px;
+}
+
+header,
+main,
+footer {
+  padding: 1rem;
+}
+
+footer {
+  border-top: 1px solid #ccc;
+}
+
+a{color: #a67c52;                       
+  text-decoration: none;
+}
+
+.nav-link {
+  color: #a67c52;
+}
+
+.nav-link:hover {
+  background-color: #6b4226;
+} 
+
+.nav-tabs .nav-link.active {
+  background-color: #6b4226;
+  color: #fffaf3;
+}
+
+.guitar-table {               
+    width: 100%;              
+    max-width: 1100px;        
+    margin: 30px auto;        
+    border-collapse: separate;
+    border-spacing: 30px;     
+    border: none;             
+}     
+
+.guitar-table tr, .guitar-table td {
+    border: none;                   
+    padding: 26px;                  
+    text-align: left;             
+    background: #fffaf3;            
+}       
+
+label {
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+.people {
+  height: 200px;
+  object-fit: cover;
+}

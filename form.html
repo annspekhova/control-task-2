@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Форма заказа</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+<div class="container">
+
+    <header class="card">
+        <div class="card-body bg-color">
+            <img class="logo img-fluid" src="./images/hse.png">
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <a class="nav-link" href="./index.html">Главная</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="./form.html">Форма</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./shop.html">Магазин</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./major.html">Я и моя образовательная программа</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="card-body">
+        <h4 class="card-title text-center" id="top_of_page">Оформление заказа</h4>
+
+        <form action="https://www.bing.com/search" id="UserEnter" name="UserEnter" target="_blank">
+        <input type="hidden" name="q" value="search">
+
+                <div class="mb-3">
+                    <label for="customerName" class="form-label">Ваше имя</label>
+                    <input type="text" class="form-control" id="customerName" name="customer_name" placeholder="Анна" value="Анна">
+                </div>
+
+                <div class="mb-3">
+                    <label for="customerEmail" class="form-label">Электронная почта</label>
+                    <input type="email" class="form-control" id="customerEmail" name="email" placeholder="name@example.com" value="guitar@mail.ru">
+                </div>
+
+                <div class="mb-3">
+                    <label for="guitarType" class="form-label">Вид гитары</label>
+                    <select class="form-select" id="guitarType" name="guitar_type">
+                        <option>Классическая</option>
+                        <option selected>Акустическая</option>
+                        <option>Электрогитара</option>
+                        <option>Электроакустика</option>
+                        <option>Полуакустика</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="guitarName" class="form-label">Название гитары</label>
+                    <input type="text" class="form-control" id="guitarName" name="guitar_name" placeholder="Название гитары" value="Cort AD810">
+                </div>
+
+                <div class="mb-3">
+                    <label for="stringsCount" class="form-label">Количество комплектов струн</label>
+                    <input type="number" class="form-control" id="stringsCount" name="strings_count" min="1" max="20" placeholder="От 1 до 20">
+                </div>
+
+                <div class="mb-3">
+                    <label for="stringsMaterial" class="form-label">Материал струн</label>
+                    <select class="form-select" id="stringsMaterial" name="strings_material" required>
+                        <option>Нейлон (для классических гитар)</option>
+                        <option>Бронза</option>
+                        <option selected>Фосфорная бронза</option>
+                        <option>Никель</option>
+                        <option>Нержавеющая сталь</option>
+                    </select>
+                </div>
+
+                <!-- radio: одно имя у всей группы, разные value, ничего не выбрано заранее -->
+                <div class="mb-3">
+                    <div class="form-check">
+                        <p>Комбоусилитель</p>
+                        <input class="form-check-input" type="radio" name="combo_amp" id="ampYes">
+                        <label class="form-check-label" for="ampYes">Нужен</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="combo_amp" id="ampNo" checked>
+                        <label class="form-check-label" for="ampNo">Не нужен</label>
+                    </div>
+                </div>
+
+                <!-- checkbox: одно имя, разные value (на сервер придёт список выбранных) -->
+                <div class="mb-3">
+                    <p class="form-label mb-1">Дополнительные услуги</p>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="services" id="tune">
+                        <label class="form-check-label" for="tune">Настройка гитары</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="services" id="restring" checked>
+                        <label class="form-check-label" for="restring">Замена струн</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="services" id="frets">
+                        <label class="form-check-label" for="frets">Замена ладов</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="services" id="bridges">
+                        <label class="form-check-label" for="bridges">Замена порожков</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="services" id="pickups">
+                        <label class="form-check-label" for="pickups">Установка звукоснимателей</label>
+                    </div>
+
+                </div>
+                
+
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary">Отправить</button>
+                </div>
+
+        </form>
+        <a href="#top_of_page">к началу страницы</a>
+    </main>
+
+    <div class="card">
+        <div class="card-body">
+           Footer
+        </div>
+    </div>
+
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous">
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
